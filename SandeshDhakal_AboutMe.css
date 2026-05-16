@@ -1,0 +1,280 @@
+/* ============================================ */
+/* Sandesh Dhakal - Assignment 3 CSS File       */
+/* Last Updated: April 26, 2026 7:15 PM CST     */
+/* ============================================ */
+
+/* ---------- PAGE BACKGROUND COLOR ---------- */
+body {
+    background-color: #fdf6e3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    color: #2c3e2f;
+    margin: 40px;
+    line-height: 1.6;
+}
+
+/* ---------- HEADER STYLES ---------- */
+h1 {
+    color: #3e2723;
+    font-size: 2.2rem;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    border-bottom: 2px solid #d4a373;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h2 {
+    color: #5d4037;
+    font-size: 1.8rem;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    margin-top: 30px;
+    border-left: 5px solid #bc9a6c;
+    padding-left: 15px;
+}
+
+h3 {
+    color: #6d4c41;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* ---------- BODY & PARAGRAPH TEXT ---------- */
+body, p {
+    color: #2c3e2f;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------- LINK STYLES ---------- */
+a {
+    color: #8b5a2b;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #c73d23;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #6a4e2e;
+}
+
+/* ---------- NAVIGATION STYLES ---------- */
+nav {
+    background-color: #e9e0c7;
+    padding: 15px 25px;
+    border-radius: 12px;
+    margin: 25px 0;
+    border: 1px solid #ccb38c;
+}
+
+nav h1 {
+    font-size: 1.5rem;
+    border-bottom: none;
+    color: #4e342e;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+nav li {
+    margin: 8px 0;
+}
+
+nav a {
+    color: #8b5a2b;
+}
+
+nav a:hover {
+    color: #c73d23;
+}
+
+/* ---------- LOGO CONTAINER (CENTERED - keep as is) ---------- */
+.logo-container {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.ecu-logo {
+    width: 150px;
+    background: white;
+    padding: 8px 20px;
+    border-radius: 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ---------- ABOUT ME SECTION ---------- */
+#aboutSection {
+    background-color: #fffaf0;
+    padding: 15px 25px;
+    border-radius: 20px;
+    margin: 25px 0;
+}
+
+/* IMAGE - LEFT ALIGNED */
+.about-image {
+    text-align: left;
+    margin: 20px 0;
+}
+
+.about-image img {
+    display: block;
+    border-radius: 20px;
+    border: 3px solid #bc9a6c;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.img-caption {
+    font-size: 0.85rem;
+    color: #6b4c3a;
+    margin-top: 8px;
+}
+
+/* ---------- GRID CONTAINER (2x2 Layout) ---------- */
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 30px 0;
+}
+
+/* ---------- GRID TILE STYLES ---------- */
+.grid-tile {
+    border: 2px solid #b97f44;
+    border-radius: 16px;
+    background-color: rgba(245, 222, 179, 0.85);
+    padding: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.grid-tile:hover {
+    background-color: rgba(205, 170, 120, 0.92);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    border-color: #8b5a2b;
+}
+
+.grid-tile h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 5px;
+    border-left: none;
+    padding-left: 0;
+    color: #5d3a1a;
+    font-weight: bold;
+    font-family: 'Courier New', 'Georgia', monospace;
+}
+
+.grid-tile h3 {
+    margin-top: 0;
+    color: #7b4a2a;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+.grid-tile p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.tile-icon {
+    font-size: 2rem;
+    text-align: right;
+    margin-top: 10px;
+    opacity: 0.7;
+}
+
+.extra-course-note {
+    background-color: #f0e5d2;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin-top: 15px;
+    border-left: 5px solid #b97f44;
+    font-size: 0.9rem;
+}
+
+/* ---------- HOBBIES SECTION ---------- */
+#hobbiesSection {
+    background-color: #fffaf0;
+    padding: 15px 25px;
+    border-radius: 20px;
+    margin: 25px 0;
+}
+
+#hobbiesSection ul {
+    list-style-type: circle;
+    padding-left: 25px;
+}
+
+#hobbiesSection li {
+    margin: 8px 0;
+}
+
+/* IFRAME/VIDEO - LEFT ALIGNED */
+.iframe-container {
+    text-align: left;
+    margin: 25px 0;
+}
+
+.iframe-container iframe {
+    display: block;
+    border-radius: 16px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    max-width: 100%;
+}
+
+.iframe-caption {
+    font-size: 0.85rem;
+    color: #6b4c3a;
+    margin-top: 8px;
+}
+
+/* ---------- FOOTER & ECU LINK ---------- */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px dashed #d4b48c;
+    font-size: 0.9rem;
+}
+
+.ecu-link {
+    font-size: 1.1rem;
+}
+
+.update-stamp {
+    font-size: 0.75rem;
+    color: #8e7a60;
+    margin-top: 10px;
+}
+
+/* ---------- SECTION ID smooth scrolling ---------- */
+section {
+    scroll-margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    body {
+        margin: 20px;
+    }
+    
+    .iframe-container iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+}
